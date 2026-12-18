@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poetry Haven</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Poetry Haven ♡</h1>
+        <p>A little world made of words and feelings.</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#poems">Poems</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <h2>Welcome to Poetry Haven</h2>
+        <p>
+            Find comfort, love, inspiration, and emotions
+            through beautiful collections of poetry.
+        </p>
+        <a href="#categories" class="explore-btn">
+            Explore Poems
+        </a>
+    </section>
+
+    <section id="categories">
+        <h2>Poem Categories</h2>
+
+        <div class="category-container">
+            <button onclick="filterPoems('all')">All Poems</button>
+            <button onclick="filterPoems('love')">Love</button>
+            <button onclick="filterPoems('sadness')">Sadness</button>
+            <button onclick="filterPoems('nature')">Nature</button>
+            <button onclick="filterPoems('hope')">Hope</button>
+            <button onclick="filterPoems('friendship')">Friendship</button>
+        </div>
+    </section>
+
+<!-- ===== SHARE YOUR POETRY ===== -->
+
+<section id="publish">
+    <h2>Share Your Poetry ♡</h2>
+
+    <p class="publish-description">
+        Every heart has a story. Every soul has a poem.
+        Share yours with the world.
+    </p>
+
+    <div class="publish-form">
+
+        <input
+            type="text"
+            id="author-name"
+            placeholder="Your pen name..."
+        >
+
+        <input
+            type="text"
+            id="poem-title"
+            placeholder="Give your poem a title..."
+        >
+
+        <select id="poem-category">
+            <option value="love">Love</option>
+            <option value="sadness">Sadness</option>
+            <option value="nature">Nature</option>
+            <option value="hope">Hope</option>
+            <option value="friendship">Friendship</option>
+        </select>
+
+        <textarea
+            id="poem-content"
+            placeholder="Write your beautiful poem here..."
+            rows="10"
+        ></textarea>
+
+        <button onclick="publishPoem()">
+            Publish My Poem ♡
+        </button>
+
+        <p id="publish-message"></p>
+
+    </div>
+</section>
+
+    <section id="poems">
+        <h2>Our Poetry Collection</h2>
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search for a poem..."
+            oninput="searchPoems()"
+        >
+
+        <div class="poem-container" id="poem-list"></div>
+    </section>
+
+    <div id="poem-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closePoem()">&times;</span>
+           <h2 id="modal-title"></h2>
+            <p id="modal-author"></p>
+            <p id="modal-category"></p>
+            <div id="modal-poem"></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Poetry Haven | Made with ♡ and words.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
