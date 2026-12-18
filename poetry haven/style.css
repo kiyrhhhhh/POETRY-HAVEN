@@ -1,0 +1,489 @@
+
+/* ===== GOOGLE FONTS ===== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+/* ===== GENERAL STYLE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff8f5;
+    color: #59434a;
+    line-height: 1.7;
+}
+
+/* ===== HEADER ===== */
+header {
+    background: #f3dce0;
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 1px solid #ebcbd2;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: #965d70;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #896d75;
+    font-size: 14px;
+    margin-top: 8px;
+    letter-spacing: 1px;
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+    padding: 17px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 12px rgba(100, 60, 70, 0.06);
+}
+
+nav a {
+    text-decoration: none;
+    color: #895d6b;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d17e98;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+    min-height: 430px;
+    padding: 100px 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(
+        135deg,
+        #f8e6e7,
+        #fff4ed,
+        #f4dce4
+    );
+}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: #965d70;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 550px;
+    color: #80646c;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+/* ===== EXPLORE BUTTON ===== */
+.explore-btn {
+    display: inline-block;
+    background: #b9788d;
+    color: white;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-size: 14px;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(185, 120, 141, 0.2);
+}
+
+.explore-btn:hover {
+    background: #965d70;
+    transform: translateY(-3px);
+}
+
+/* ===== SECTIONS ===== */
+section:not(.hero) {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    color: #965d70;
+    margin-bottom: 30px;
+}
+
+/* ===== CATEGORY BUTTONS ===== */
+.category-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.category-container button {
+    border: 1px solid #e5bdc9;
+    background: #fff;
+    color: #9b6879;
+    padding: 11px 24px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.category-container button:hover {
+    background: #b9788d;
+    color: white;
+    border-color: #b9788d;
+    transform: translateY(-3px);
+}
+
+/* ===== POEM SEARCH ===== */
+#search {
+    width: 100%;
+    max-width: 450px;
+    padding: 14px 20px;
+    margin-bottom: 35px;
+    border: 1px solid #e8cbd3;
+    border-radius: 30px;
+    outline: none;
+    background: white;
+    color: #59434a;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+#search:focus {
+    border-color: #b9788d;
+    box-shadow: 0 0 10px rgba(185, 120, 141, 0.15);
+}
+
+#search::placeholder {
+    color: #b69aa3;
+}
+
+/* ===== POEM CARDS ===== */
+.poem-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    margin-top: 15px;
+    text-align: left;
+}
+
+/* Apply this class to each poem card in JavaScript */
+.poem-card {
+    background: #fff;
+    padding: 28px;
+    border-radius: 15px;
+    border: 1px solid #f0dce1;
+    box-shadow: 0 5px 18px rgba(100, 60, 70, 0.06);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.poem-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(150, 93, 112, 0.13);
+    border-color: #d9a7b7;
+}
+
+.poem-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    color: #965d70;
+    margin-bottom: 10px;
+}
+
+.poem-card p {
+    font-size: 13px;
+    color: #927780;
+}
+
+.poem-card .category {
+    display: inline-block;
+    background: #f8e8ed;
+    color: #a66e80;
+    padding: 5px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    margin-top: 15px;
+}
+
+/* ===== POEM MODAL ===== */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 200;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(55, 35, 42, 0.65);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-content {
+    background: #fffaf8;
+    padding: 40px;
+    width: 100%;
+    max-width: 600px;
+    max-height: 85vh;
+    overflow-y: auto;
+    border-radius: 18px;
+    position: relative;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+    animation: appear 0.3s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.modal-content h2 {
+    font-family: 'Playfair Display', serif;
+    color: #965d70;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+#modal-category {
+    color: #c18a9c;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+#modal-poem {
+    white-space: pre-line;
+    line-height: 2;
+    color: #725861;
+    font-size: 15px;
+}
+
+.close {
+    position: absolute;
+    top: 12px;
+    right: 22px;
+    font-size: 30px;
+    color: #b9788d;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.close:hover {
+    color: #754453;
+    transform: rotate(90deg);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #f3dce0;
+    text-align: center;
+    padding: 25px 15px;
+    color: #896d75;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    nav {
+        gap: 20px;
+        padding: 15px 8px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 75px 20px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 13px;
+    }
+
+    section:not(.hero) {
+        padding: 45px 6%;
+    }
+
+    section h2 {
+        font-size: 27px;
+    }
+
+    .category-container {
+        gap: 10px;
+    }
+
+    .category-container button {
+        padding: 9px 17px;
+    }
+
+    .modal-content {
+        padding: 30px 22px;
+    }
+}
+
+/* ===== POEM VISIBILITY FIX ===== */
+
+#poem-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+.poem-card {
+    display: block;
+    min-height: 180px;
+    background: #ffffff;
+    color: #59434a;
+    padding: 28px;
+    border-radius: 15px;
+    border: 1px solid #f0dce1;
+    cursor: pointer;
+}
+
+.read-more {
+    color: #b9788d !important;
+    font-size: 12px !important;
+    margin-top: 15px;
+}
+
+.no-poems {
+    color: #965d70;
+    text-align: center;
+    grid-column: 1 / -1;
+}
+
+/* ===== PUBLISH POETRY SECTION ===== */
+
+#publish {
+    background: #fdf0f2;
+}
+
+.publish-description {
+    color: #896d75;
+    margin: -15px auto 30px;
+    font-size: 14px;
+}
+
+.publish-form {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(100, 60, 70, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.publish-form input,
+.publish-form select,
+.publish-form textarea {
+    width: 100%;
+    padding: 14px 17px;
+    border: 1px solid #e8cbd3;
+    border-radius: 10px;
+    outline: none;
+    background: #fffaf9;
+    color: #59434a;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+}
+
+.publish-form textarea {
+    resize: vertical;
+    line-height: 1.8;
+}
+
+.publish-form input:focus,
+.publish-form select:focus,
+.publish-form textarea:focus {
+    border-color: #b9788d;
+    box-shadow: 0 0 8px rgba(185, 120, 141, 0.15);
+}
+
+.publish-form button {
+    background: #b9788d;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 30px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.publish-form button:hover {
+    background: #965d70;
+    transform: translateY(-2px);
+}
+
+#publish-message {
+    color: #965d70;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* Writer's Name */
+.poem-author {
+    font-size: 12px;
+    color: #b9788d;
+    font-style: italic;
+    margin-top: -8px;
+    margin-bottom: 12px;
+}
+.delete-poem {
+    background: #f3dce0;
+    color: #965d70;
+    border: none;
+    padding: 9px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.delete-poem:hover {
+    background: #965d70;
+    color: white;
+}
